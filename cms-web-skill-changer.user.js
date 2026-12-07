@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         CMS Web Skill Changer
 // @namespace    https://172.31.39.50:8443/
-// @version      2026-02-11.02
+// @version      2026-12-07.01
 // @author       You
 // @description  Make skill changes easier
 // @match        https://172.31.39.50:8443/CMSWeb/
@@ -59,26 +59,31 @@ let skillProfiles = {
     "ERD NE": [
         { level: 2, percent: 0, skill: 5028, interruptibleAux: 0 },
         { level: 2, percent: 0, skill: 5029, interruptibleAux: 0 },
+        { level: 1, percent: 0, skill: 5003, interruptibleAux: 0 },
         { level: 3, percent: 0, skill: 8000, interruptibleAux: 0 }
     ],
     "ERD NC": [
         { level: 2, percent: 0, skill: 5028, interruptibleAux: 0 },
         { level: 2, percent: 0, skill: 5019, interruptibleAux: 0 },
+        { level: 1, percent: 0, skill: 5003, interruptibleAux: 0 },
         { level: 3, percent: 0, skill: 8000, interruptibleAux: 0 }
     ],
     "ERD NW": [
         { level: 2, percent: 0, skill: 5028, interruptibleAux: 0 },
         { level: 2, percent: 0, skill: 5021, interruptibleAux: 0 },
+        { level: 1, percent: 0, skill: 5003, interruptibleAux: 0 },
         { level: 3, percent: 0, skill: 8000, interruptibleAux: 0 }
     ],
     "ERD SE": [
         { level: 2, percent: 0, skill: 2028, interruptibleAux: 0 },
         { level: 2, percent: 0, skill: 2020, interruptibleAux: 0 },
+        { level: 1, percent: 0, skill: 2003, interruptibleAux: 0 },
         { level: 3, percent: 0, skill: 8000, interruptibleAux: 0 }
     ],
     "ERD SW": [
         { level: 2, percent: 0, skill: 2028, interruptibleAux: 0 },
         { level: 2, percent: 0, skill: 2068, interruptibleAux: 0 },
+        { level: 1, percent: 0, skill: 2003, interruptibleAux: 0 },
         { level: 3, percent: 0, skill: 8000, interruptibleAux: 0 }
     ]
 };
